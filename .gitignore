@@ -1,0 +1,12 @@
+.env
+.env*
+!.env.example
+__pycache__/
+*.py[cod]
+.data-cache/
+.vercel/
+.DS_Store
+MEMORY.md
+NammaSutha-Substack-Draft.md
+blueprint.html
+substack-assets/

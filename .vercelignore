@@ -1,0 +1,8 @@
+.env
+.data-cache
+.git
+__pycache__
+MEMORY.md
+blueprint.html
+Dockerfile
+.dockerignore
