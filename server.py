@@ -69,8 +69,10 @@ SOURCE_DISK_CACHE_SECONDS = 24 * 60 * 60
 def load_env() -> dict[str, str]:
     """Read only simple KEY=value pairs from the private local .env file."""
     values = dict(os.environ)
-    env_file = ROOT / ".env"
-    if env_file.exists():
+    for name in (".env", ".env.local"):
+        env_file = ROOT / name
+        if not env_file.exists():
+            continue
         for raw_line in env_file.read_text(encoding="utf-8").splitlines():
             line = raw_line.strip()
             if line and not line.startswith("#") and "=" in line:

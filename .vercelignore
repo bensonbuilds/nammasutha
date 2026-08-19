@@ -6,3 +6,5 @@ MEMORY.md
 blueprint.html
 Dockerfile
 .dockerignore
+app
+scripts
